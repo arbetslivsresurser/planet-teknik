@@ -1713,5 +1713,19 @@
 "title": "uBlock Origin finns kvar i Firefox, även i Android-mobilen",
 "summary": "Den fullständiga uBlock Origin togs bort ur Chrome Web Store den 31 augusti 2026, men den finns kvar i Firefox, både på datorn och i Firefox för Android. Installationen tar en minut. Är Firefox på svenska slår tillägget dessutom på den svenska filterlistan själv, och annars slår du på den i kontrollpanelen. I Chrome finns ... Läs mer",
 "published_at": "2026-12-07 00:56:32"
+},
+{
+"link": "https://www.iphone24.se/samtal-vantar-iphone/",
+"domain": "iphone24.se",
+"title": "Samtal väntar på Iphone: så svarar du när någon annan ringer",
+"summary": "Du pratar med en kund, och efteråt ser du att någon annan har ringt och hamnat i röstbrevlådan utan att du märkte något.",
+"published_at": "2026-12-08 23:20:35"
+},
+{
+"link": "https://www.bigserpenergy.com/orphan-pages-seo/",
+"domain": "bigserpenergy.com",
+"title": "SEO orphan pages need a link or a 404, not a sitemap fix",
+"summary": "A crawler audit on a large site can flag thousands of orphan pages, and the flag alone does not mean they harm the site. Each orphan needs one of three decisions: link it, redirect it or retire it. Taking the URLs out of the sitemap is none of them, and on its own it does […]",
+"published_at": "2026-12-08 00:52:00"
 }
 ]
