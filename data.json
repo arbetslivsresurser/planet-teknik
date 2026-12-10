@@ -1727,5 +1727,26 @@
 "title": "SEO orphan pages need a link or a 404, not a sitemap fix",
 "summary": "A crawler audit on a large site can flag thousands of orphan pages, and the flag alone does not mean they harm the site. Each orphan needs one of three decisions: link it, redirect it or retire it. Taking the URLs out of the sitemap is none of them, and on its own it does […]",
 "published_at": "2026-12-08 00:52:00"
+},
+{
+"link": "https://www.heatmap.se/matomo/",
+"domain": "heatmap.se",
+"title": "Matomo är gratis på egen server men SAML och heatmaps kostar",
+"summary": "Matomo började som ett studentprojekt 2007, när ingenjörsstudenten Matthieu Aubry och några vänner byggde ett eget analysverktyg med öppen källkod. Det hette Piwik fram till 2018. I dag går Matomo att installera på en egen server, och själva programmet kostar ingenting. Tilläggen kostar: heatmaps, trattar, inloggning med SAML och cirka 15 andra funktioner säljs som ... Läs mer",
+"published_at": "2026-12-09 13:50:00"
+},
+{
+"link": "https://www.iphone24.se/billigaste-mobilabonnemang-iphone/",
+"domain": "iphone24.se",
+"title": "Så hittar du det billigaste mobilabonnemanget för Iphone",
+"summary": "Hallon var billigast för den som surfar lite. Vimla var billigast för den som behöver omkring 20 eller 50 GB i månaden, tack vare dubbel surf i två år. Det gäller kostnaden för det första året, med priserna som gällde den 8 december 2026 och utan bindningstid. Kampanjpriset varar bara några månader, och på sikt ... Läs mer",
+"published_at": "2026-12-09 09:33:52"
+},
+{
+"link": "https://www.conv.se/kategorisidor/",
+"domain": "conv.se",
+"title": "Så bygger du kategorisidor som både rankar och säljer",
+"summary": "En kategorisida ska göra två saker som drar åt olika håll. Köparen vill kunna filtrera och sortera fritt, och varje filterval kan ge en ny adress. Googles sökrobot vill hitta produkterna utan att gå vilse bland tiotusentals varianter av samma lista. Inget av momenten kräver någon formell behörighet. Däremot kräver robots.txt, statuskoder och kanoniska adresser ... Läs mer",
+"published_at": "2026-12-09 01:00:00"
 }
 ]
