@@ -1748,5 +1748,33 @@
 "title": "Så bygger du kategorisidor som både rankar och säljer",
 "summary": "En kategorisida ska göra två saker som drar åt olika håll. Köparen vill kunna filtrera och sortera fritt, och varje filterval kan ge en ny adress. Googles sökrobot vill hitta produkterna utan att gå vilse bland tiotusentals varianter av samma lista. Inget av momenten kräver någon formell behörighet. Däremot kräver robots.txt, statuskoder och kanoniska adresser ... Läs mer",
 "published_at": "2026-12-09 01:00:00"
+},
+{
+"link": "https://www.laddtider.se/seo-test/",
+"domain": "laddtider.se",
+"title": "Vilket SEO-test svarar på din fråga om hemsidan?",
+"summary": "På en sida som Google själv använder som exempel syntes det största innehållselementet inom 1,8 sekunder för tre av fyra riktiga besök. Labbtestet av samma sida gav 3,0 sekunder. Båda siffrorna stämmer. Testen bakom dem mäter olika saker. Ett hastighetstest, ett indexeringstest och en SEO-granskning skiljer sig ännu mer åt och kan därför ge tre ... Läs mer",
+"published_at": "2026-12-10 03:45:00"
+},
+{
+"link": "https://www.playbook.se/personligt-brev-eller-urvalsfragor/",
+"domain": "playbook.se",
+"title": "Kompetensbaserad rekrytering bedömer svar mot kravprofilen",
+"summary": "Ska ni rekrytera en projektledare ger urvalsfrågor i ansökningsformuläret oftast ett bättre underlag än ett personligt brev. Alla sökande svarar på samma frågor, och svaren går att poängsätta mot kravprofilen. Brevet är rätt val när skriftlig förmåga är ett krav i rollen. Brevet har samtidigt inte försvunnit ur annonserna: av 37 987 aktiva annonser på ... Läs mer",
+"published_at": "2026-12-10 01:14:00"
+},
+{
+"link": "https://www.textmaskinen.se/personligt-brev-ai/",
+"domain": "textmaskinen.se",
+"title": "Personligt brev med AI blir ditt eget med dina exempel",
+"summary": "Ett personligt brev som ChatGPT eller ett annat AI-verktyg skrivit på egen hand känns ofta igen, men en AI-detektor kan inte säkert avgöra saken. Formuleringarna avslöjar brevet: allmänna egenskaper utan exempel, samma fraser som i alla andras brev och ibland uppgifter som du aldrig har lämnat. Brevet blir ditt eget när verktyget får dina exempel ... Läs mer",
+"published_at": "2026-12-10 00:47:00"
+},
+{
+"link": "https://www.iphone24.se/overfor-till-ny-iphone-snabbstart/",
+"domain": "iphone24.se",
+"title": "Överför till ny Iphone med Snabbstart: så får du med allt",
+"summary": "Den nya Iphonen ligger uppackad bredvid den gamla, och nästan allt kan följa med i en enda överföring: bilder, appar, meddelanden, inställningar och lösenord.",
+"published_at": "2026-12-09 23:38:35"
 }
 ]
