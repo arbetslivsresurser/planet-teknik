@@ -1776,5 +1776,40 @@
 "title": "Överför till ny Iphone med Snabbstart: så får du med allt",
 "summary": "Den nya Iphonen ligger uppackad bredvid den gamla, och nästan allt kan följa med i en enda överföring: bilder, appar, meddelanden, inställningar och lösenord.",
 "published_at": "2026-12-09 23:38:35"
+},
+{
+"link": "https://www.heatmap.se/ga4/",
+"domain": "heatmap.se",
+"title": "GA4 bygger på händelser, och parametrarna bär detaljerna",
+"summary": "Den 1 juli 2023 slutade standardegendomarna i Universal Analytics att ta emot data, medan 360-egendomar med en aktiv beställning fick behandla data till den 1 juli 2024. Från veckan som började den 1 juli 2024 förlorade de flesta åtkomsten till de gamla rapporterna. Efterträdaren Google Analytics 4, oftast kallad GA4, har inga mål, ingen händelsekategori ... Läs mer",
+"published_at": "2026-12-11 18:58:00"
+},
+{
+"link": "https://www.automagiska.se/foretagsagent-chatgpt/",
+"domain": "automagiska.se",
+"title": "Så skapar och delar du en egen agent för företaget i ChatGPT",
+"summary": "Sedan november 2026 kan ett företag ta hand om sin egen profil i ChatGPT och bygga en agent som svarar kunderna på frågor om sortiment och villkor. Allt sköts i Business Hub, och för att göra anspråk på företaget behövs varken annonskonto eller ett ChatGPT Enterprise-avtal. Tjänsten heter Businesses in ChatGPT och är i betaversion. ... Läs mer",
+"published_at": "2026-12-11 14:35:00"
+},
+{
+"link": "https://www.admaker.se/chatgpt-ads/",
+"domain": "admaker.se",
+"title": "Så fungerar ChatGPT Ads och den nya målbudgivningen",
+"summary": "Sedan den 31 augusti 2026 kan ett svenskt företag köpa annonser i ChatGPT på egen hand, i OpenAI:s verktyg Ads Manager. Annonsen visas under ChatGPT:s svar och väljs ut efter vad samtalet handlar om, inte efter ett sökord. Nu ändrar OpenAI också hur budgivningen går till: annonsören anger ett mål för vad ett klick eller ... Läs mer",
+"published_at": "2026-12-11 14:30:00"
+},
+{
+"link": "https://www.dave.se/hur-fungerar-en-dammsugare/",
+"domain": "dave.se",
+"title": "Hur fungerar en dammsugare? Luften utanför trycker in dammet",
+"summary": "En dammsugare fungerar med undertryck. En elmotor driver en fläkt som blåser ut luft ur maskinen, så att trycket inuti blir lägre än i rummet. Luften utanför trycker sig då in genom munstycket och tar med sig damm och smulor. På väg till fläkten passerar luften påsen eller behållaren och ett eller flera filter, som ... Läs mer",
+"published_at": "2026-12-11 02:12:00"
+},
+{
+"link": "https://www.iphone24.se/spionprogram-iphone-sakerhetskontroll/",
+"domain": "iphone24.se",
+"title": "Spionprogram på Iphone? Så ser du vem som har åtkomst",
+"summary": "Vet någon var du har varit, vad du har fotat eller vilka du har skrivit med, beror det oftast på något ni en gång delade.",
+"published_at": "2026-12-11 00:21:41"
 }
 ]
