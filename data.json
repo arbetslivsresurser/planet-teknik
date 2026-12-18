@@ -1895,5 +1895,68 @@
 "title": "Så klarar kassan tillgänglighetskraven för e-handel",
 "summary": "Sedan den 28 juni 2025 ska e-handel som säljer till konsumenter vara tillgänglig för personer med funktionsnedsättning, utom när den drivs av ett mikroföretag. Kravet gäller hela köpflödet, kassan inräknad. För kassans formulär betyder det bland annat synliga etiketter, fält som godtar flera skrivsätt och felmeddelanden som talar om hur felet rättas. Lagen gäller e-handel ... Läs mer",
 "published_at": "2026-12-16 09:39:00"
+},
+{
+"link": "https://www.909.se/analog-drum-machine/",
+"domain": "909.se",
+"title": "Analog drum machines make drums with circuits, not samples",
+"summary": "An analog drum machine makes each drum sound with electronic circuits at the moment it plays. A sample-based drum machine plays back a recording of a drum that is stored in its memory. That is the difference behind the word “analog” in a listing. Many machines sold today mix the two, and a machine that ... Read more",
+"published_at": "2026-12-17 16:00:00"
+},
+{
+"link": "https://www.909.se/how-to-clear-a-sample/",
+"domain": "909.se",
+"title": "How to clear a sample before you release the track",
+"summary": "In practice, clearing a sample from a 1970s soul record for release in the United States means asking two owners. One owns the sound recording, usually the record label that released it or a company that later acquired the rights. The other owns the musical composition, usually the songwriter’s music publisher. A recording and a ... Read more",
+"published_at": "2026-12-17 15:50:00"
+},
+{
+"link": "https://www.oneclick.se/kreditfaktura/",
+"domain": "oneclick.se",
+"title": "Kreditfakturan ska hänvisa till fakturan som blev fel",
+"summary": "Har du skickat en faktura på för högt belopp ska du inte skicka en ny faktura i stället, och du ska inte heller makulera den gamla. Du rättar den med en kreditfaktura som hänvisar till den ursprungliga fakturan och dess nummer. Har du fakturerat 12 500 kronor för mycket, varav 2 500 kronor moms, krediterar ... Läs mer",
+"published_at": "2026-12-17 15:45:00"
+},
+{
+"link": "https://www.oneclick.se/kvitto-mall/",
+"domain": "oneclick.se",
+"title": "Mall för kvitto ska ha datum, säljare, vad du sålt och moms",
+"summary": "Ett kvitto som du skriver själv ska visa datum, ditt namn och ditt personnummer eller organisationsnummer, vad kunden har köpt och vad det kostade. Tar firman ut moms ska momsbeloppet också stå med. Ge kvittot ett kvittonummer och skriv kundens namn, så duger din kopia som verifikation i bokföringen. Ett kvitto med de uppgifterna är ... Läs mer",
+"published_at": "2026-12-17 15:25:00"
+},
+{
+"link": "https://www.909.se/how-to-chop-samples/",
+"domain": "909.se",
+"title": "Chopping samples starts with transients and ends by hand",
+"summary": "Chopping samples means cutting a recorded loop into its separate hits and putting each hit on its own pad or key. You can place the cuts in three ways: at every transient, where the waveform jumps as a hit starts; on a fixed grid of beats; or by hand. For a drum break, slice by ... Read more",
+"published_at": "2026-12-17 15:20:00"
+},
+{
+"link": "https://www.oneclick.se/kortterminal/",
+"domain": "oneclick.se",
+"title": "En kortterminal utan månadsavgift passar den som säljer lite",
+"summary": "Säljer du för 15 000 kronor i månaden med kort blir det i regel billigast med en kortläsare utan månadsavgift, där du bara betalar en procentavgift för varje köp. Vid den försäljningen kostar kortbetalningarna omkring 220 till 320 kronor i månaden hos Zettle, SumUp, myPOS och Swedbank Pay, hos Swedbank Pay förutsatt att företaget får ... Läs mer",
+"published_at": "2026-12-17 14:52:00"
+},
+{
+"link": "https://www.adblock.se/acceptable-ads/",
+"domain": "adblock.se",
+"title": "Varför visar annonsblockeraren fortfarande annonser?",
+"summary": "Du har installerat en annonsblockerare, och ändå står det en annons överst i sökresultatet eller bredvid artikeln du läser. Använder du Adblock Plus eller AdBlock är det oftast ingen bugg. Båda tilläggen släpper som standard igenom annonser som godkänts i programmet Acceptable Ads, och annonserna försvinner när du stänger av inställningen för godtagbara annonser. Varför ... Läs mer",
+"published_at": "2026-12-17 14:27:52"
+},
+{
+"link": "https://www.iphone24.se/own-your-phone/",
+"domain": "iphone24.se",
+"title": "Own Your Phone vill ge dig rätt att låsa upp mobilen",
+"summary": "Du har betalat för din Iphone, men den är byggd för att bara starta ett system som Apple har signerat.",
+"published_at": "2026-12-17 13:33:09"
+},
+{
+"link": "https://www.2005.se/record-digitakt-ii-ableton-live-lite/",
+"domain": "2005.se",
+"title": "How to record a Digitakt II into Ableton Live Lite with Overbridge or a cable",
+"summary": "You have a pattern on the Digitakt II worth keeping and a copy of Ableton Live Lite that came with a piece of gear. There are three ways to get the music into the computer: an audio cable into an interface, the Digitakt II's own USB audio mode, or Overbridge. For a stereo recording of ... Read more",
+"published_at": "2026-12-17 11:41:44"
 }
 ]
