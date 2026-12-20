@@ -1986,5 +1986,40 @@
 "title": "Rensa cookies på Iphone utan att loggas ut överallt",
 "summary": "En webbplats vägrar ladda eller varukorgen har hakat upp sig. Då kan det räcka att ta bort cookies, eller kakor, för just den webbplatsen. I Safari på Iphone gör du det under Inställningar, Appar, Safari, Avancerat och Webbplatsdata. Du loggas ut bara från den webbplatsen, och historiken ligger kvar. Menyvägarna i Safari gäller Ios 27 ... Läs mer",
 "published_at": "2026-12-17 23:15:00"
+},
+{
+"link": "https://www.playbook.se/kravspecifikation-hemsida/",
+"domain": "playbook.se",
+"title": "Kravspecifikation för ny hemsida ska gå att testa, med mall",
+"summary": "En kravspecifikation för en ny webbplats beskriver vad webbplatsen ska klara, inte hur den ska byggas. Varje krav ska vara skrivet så att du kan kontrollera det när leverantören lämnar över sajten. Dela in specifikationen i sex avsnitt: mål, funktion, innehåll, teknik, tillgänglighet samt drift och förvaltning. Ett krav som att sajten ska vara snabb ... Läs mer",
+"published_at": "2026-12-19 15:25:00"
+},
+{
+"link": "https://www.admaker.se/retargeting/",
+"domain": "admaker.se",
+"title": "Retargeting med taggen når bara den som sagt ja till kakor",
+"summary": "Retargeting är annonser som visas för personer som redan har besökt din webbplats eller använt din app, till exempel den som lagt en vara i varukorgen men aldrig betalat. En tagg på webbplatsen lägger besökaren i en lista, och annonsplattformen visar sedan annonser för personerna i listan när de surfar vidare. En lista som byggs ... Läs mer",
+"published_at": "2026-12-19 13:20:00"
+},
+{
+"link": "https://www.heatmap.se/google-discover/",
+"domain": "heatmap.se",
+"title": "Trafiken från Google Discover syns bara i Search Console",
+"summary": "Trafiken från Google Discover syns bara i Search Console, i en egen resultatrapport som heter Förslag i den svenska versionen. Rapporten visas först när egendomen har fått ett minsta antal exponeringar i flödet. I GA4 och Matomo finns ingen egen kanal för Discover, eftersom besöken bär samma Referer som Google Sök. I Matomo och i ... Läs mer",
+"published_at": "2026-12-19 13:05:00"
+},
+{
+"link": "https://www.saywatt.se/vilken-elbil-har-langst-rackvidd/",
+"domain": "saywatt.se",
+"title": "Vilken elbil har längst räckvidd i verkligheten?",
+"summary": "Längst på en laddning i sträng kyla körde Lucid Air Grand Touring, 519 kilometer i vintertestet 2026 från norska motorförbundet NAF och tidningen Motor. Rekordet i NAF:s och Motors vintertester har Polestar 3, som körde 537 kilometer vintern 2025 i betydligt mildare väder. Minst tappade Hyundai Inster och MG S6 EV, 29 procent mot den ... Läs mer",
+"published_at": "2026-12-19 12:10:00"
+},
+{
+"link": "https://www.iphone24.se/glomt-losenkod-iphone/",
+"domain": "iphone24.se",
+"title": "Glömt lösenkod till Iphone? Så kommer du in igen",
+"summary": "Har du bytt lösenkod de senaste 72 timmarna och har telefonen iOS 17 eller senare, kan du låsa upp Iphone med den gamla koden, och då finns allt kvar: bilder, meddelanden och appar.",
+"published_at": "2026-12-18 23:51:49"
 }
 ]
