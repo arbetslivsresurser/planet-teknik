@@ -2098,5 +2098,40 @@
 "title": "Tips för sökmotoroptimering där AI gör grovjobbet",
 "summary": "AI kan ta grovgörat i flera av de tråkigaste SEO-momenten: sidtitlar och metabeskrivningar för många sidor, alt-texter, förslag på interna länkar, strukturerad data, gruppering av sökord och omdirigeringar när adresser byts. Inget av det får ändå gå ut ogranskat. Google skriver i sin vägledning om AI-genererat innehåll (senast uppdaterad den 1 december 2026) att det ... Läs mer",
 "published_at": "2026-12-22 23:18:00"
+},
+{
+"link": "https://www.haxette.net/dns-root-servers/",
+"domain": "haxette.net",
+"title": "DNS root servers: 13 names, 12 operators and one in Sweden",
+"summary": "The internet's address system starts with 13 server names. The first root server outside the United States stood on a desk in Stockholm.",
+"published_at": "2026-12-24 00:03:39"
+},
+{
+"link": "https://www.haxette.net/se-dns-outage-2009/",
+"domain": "haxette.net",
+"title": "The missing dot that broke every .se address in 2009",
+"summary": "On October 12, 2009, one missing dot disrupted every .se address for over an hour. Five safeguards failed to stop it.",
+"published_at": "2026-12-24 00:03:23"
+},
+{
+"link": "https://www.haxette.net/punycode-swedish-domains/",
+"domain": "haxette.net",
+"title": "Punycode explained with the Swedish letters å, ä and ö",
+"summary": "Why malmö.se sometimes turns into a string of code, how to read that code and why browsers sometimes show it instead of the name.",
+"published_at": "2026-12-24 00:03:07"
+},
+{
+"link": "https://www.haxette.net/nu-domain/",
+"domain": "haxette.net",
+"title": "The .nu domain: how an island’s address ended up in Sweden",
+"summary": "The .nu domain belongs to Niue in the South Pacific but is run from Stockholm. Read about its history, a court case in Sweden and the rules for registering a name.",
+"published_at": "2026-12-24 00:02:49"
+},
+{
+"link": "https://www.haxette.net/se-domain/",
+"domain": "haxette.net",
+"title": "The .se domain: who can register one and how it works",
+"summary": "Anyone can register a Swedish .se domain, wherever they live. Here are the rules, the blocked names and what happens if you forget to renew.",
+"published_at": "2026-12-24 00:02:31"
 }
 ]
