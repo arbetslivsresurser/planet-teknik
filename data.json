@@ -2322,5 +2322,75 @@
 "title": "Duplicate without user-selected canonical rarely needs a fix",
 "summary": "Tens of thousands of URLs under “Duplicate without user-selected canonical” in the Page indexing report are usually not worth a sprint. Google’s help article for the report calls the status “not an error, but is working as intended, because Google does not serve duplicate pages”. Google has grouped each of these URLs with another page, […]",
 "published_at": "2026-12-29 09:12:00"
+},
+{
+"link": "https://www.909.se/what-is-an-808/",
+"domain": "909.se",
+"title": "What is an 808? A kick drum that became a bass line",
+"summary": "An 808 is a drum machine, a kick drum and a bass sound. The machine is the Roland TR-808, built from 1980 to 1982. The kick drum is its long, low bass drum. In a beat-making tutorial or a comment such as “tune your 808,” the word usually means the third thing: a sample or ... Read more",
+"published_at": "2027-01-01 23:14:41"
+},
+{
+"link": "https://www.automagiska.se/ai-rost/",
+"domain": "automagiska.se",
+"title": "Sju frågor att reda ut innan du använder en AI-röst",
+"summary": "När James Earl Jones funderade på att trappa ned som Darth Vader fick han ta ställning till en AI-kopia av sin egen röst. Skådespelaren godkände att gamla inspelningar användes, och Vader kunde fortsätta tala. AI kan också läsa upp texterna på ditt företags webbplats med en kopierad röst. Är det din egen röst som ska ... Läs mer",
+"published_at": "2027-01-01 19:10:00"
+},
+{
+"link": "https://www.textmaskinen.se/sammanfatta-text-med-ai/",
+"domain": "textmaskinen.se",
+"title": "Sammanfatta text med AI utan att tappa förbehållen",
+"summary": "Rapporten var på 40 sidor och sammanfattningen får plats på en halv. Den är lätt att läsa, men där det i originalet stod att 31 av 50 deltagare var nöjda står det nu att personalen är nöjd. Be därför AI-tjänsten att lista textens förbehåll, men läs också själv vad originalet skriver om metod, urval och ... Läs mer",
+"published_at": "2027-01-01 19:04:30"
+},
+{
+"link": "https://www.2005.se/cubase-le-vs-ableton-live-lite/",
+"domain": "2005.se",
+"title": "Cubase LE vs Ableton Live Lite: which one to install first",
+"summary": "Install Ableton Live 12 Lite first if you build music from beats, loops and a groovebox, or if your computer has less than 16 GB of memory. Install Cubase LE 16 first if you write with chords and layer vocals, guitars and keys, because Lite stops at eight tracks. Neither program is a free download ... Read more",
+"published_at": "2027-01-01 18:13:49"
+},
+{
+"link": "https://www.wav.se/foley/",
+"domain": "wav.se",
+"title": "Foley och ljudeffekter spelar du in hemma med vardagsprylar",
+"summary": "Ljudet av ljussabeln i Star Wars är surret från en filmprojektor blandat med störningar från en tv. Egna ljudeffekter går att göra på samma sätt hemma, med det som finns i kök och skåp. Ett surrande kylskåp kan ge grunden till en ljussabel, en fjäderleksak av stål ger laserskott, majsstärkelse knarrar som snö och bladselleri ... Läs mer",
+"published_at": "2027-01-01 17:53:00"
+},
+{
+"link": "https://www.playbook.se/projektdirektiv/",
+"domain": "playbook.se",
+"title": "Projektdirektiv med mall och ifyllt exempel",
+"summary": "Chefen har sagt ja till projektet och någon ska börja, men alla har inte hört samma sak. En tror att hela kontoret ska byggas om, en annan att ni bara ska flytta. Projektdirektivet reder ut det innan arbetet startar: beställaren skriver kort vad projektet ska leda till, vad som inte ingår och vilka pengar och ... Läs mer",
+"published_at": "2027-01-01 17:31:05"
+},
+{
+"link": "https://www.videoproduktion.se/greenscreen/",
+"domain": "videoproduktion.se",
+"title": "Greenscreen, LED-vägg eller riktig plats? Så väljer du",
+"summary": "Ska ni filma en intervju med en kamera och en inspelningsdag räcker det långt med en riktig plats, gärna ert eget kontor eller er verkstad. Är budgeten liten är vårt råd att börja där. Gå vidare till greenscreen när bakgrunden inte finns att filma eller ska kunna bytas efteråt. Spara LED-väggen, en stor skärm som ... Läs mer",
+"published_at": "2027-01-01 16:08:00"
+},
+{
+"link": "https://www.dave.se/star-wars-ordning/",
+"domain": "dave.se",
+"title": "Star Wars i rätt ordning: börja med filmen från 1977",
+"summary": "Börja med Stjärnornas krig från 1977, som heter A New Hope på Disney Plus, och fortsätt i den ordning filmerna hade premiär. Då behåller uppföljaren från 1980 sin stora överraskning, som annars avslöjas i filmer som gjordes senare men utspelar sig tidigare. Spara händelseordningen, som inleds med Det mörka hotet, till när du redan har ... Läs mer",
+"published_at": "2027-01-01 16:02:00"
+},
+{
+"link": "https://www.iphone24.se/iphone-attack-safari-ios-27/",
+"domain": "iphone24.se",
+"title": "Attack mot Iphone via webbplatser stoppas av iOS 27.3",
+"summary": "Ett nytt attackverktyg riktar sig mot Iphone med iOS 27.0 till 27.2.1, och det kan räcka att besöka en angripen webbplats för att råka ut för det. Säkerhetsföretaget Report URI upptäckte verktyget den 28 december och har undersökt det tillsammans med Iverify. Den som har installerat iOS 27.3 eller senare är skyddad mot felet i ... Läs mer",
+"published_at": "2027-01-01 12:13:40"
+},
+{
+"link": "https://www.laddtider.se/billigt-webbhotell/",
+"domain": "laddtider.se",
+"title": "Billigt webbhotell kan bli dyrt efter första året",
+"summary": "Ett webbhotell för under 2 kronor i månaden kostar det bara första året. Simply.com Basic Suite kostar 1,95 kronor i månaden första året och 119 kronor i månaden därefter, mer än 61 gånger så mycket. Räknat på tre år med en .se-domän kostar Simply 3 337,40 kronor och är billigare än både Miss Hosting och ... Läs mer",
+"published_at": "2027-01-01 10:17:00"
 }
 ]
